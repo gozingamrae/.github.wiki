@@ -17,11 +17,7 @@
    <ul>
     <li><a href=""> :star: JAVA 코딩 컨벤션 </a></li>
     <li><a href=""> ⭕️ 오라클 컨벤션  </a></li>
-   </ul> 
-<h1> :joy_cat: 형상관리 </h1> 
-   <ul>
-    <li><a href=""> 😸 git 시작하기</a></li>
-    <li><a href=""> 🐱 commit 규칙</a></li>
+    <li><a href=""> 😸 형상관리</a></li>
    </ul> 
 <h1> ⌨️ 개발 </h1> 
    <ul>
