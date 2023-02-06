@@ -10,22 +10,18 @@
    </ul> 
 <h1>:file_folder: 데이터베이스 설계 </h1> 
    <ul>
-    <li><a href=""> 🗂 테이블 정의서 </a></li>
-    <li><a href=""> 📑 엔터티 정의 </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%93%91-%EC%97%94%ED%84%B0%ED%8B%B0-%EC%A0%95%EC%9D%98"> 📑 엔터티 정의 </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%97%82-%ED%85%8C%EC%9D%B4%EB%B8%94-%EC%A0%95%EC%9D%98%EC%84%9C"> 🗂 테이블 정의서 </a></li>
    </ul> 
 <h1>:open_hands: 그룹 룰 </h1> 
    <ul>
     <li><a href=""> :star: JAVA 코딩 컨벤션 </a></li>
     <li><a href=""> ⭕️ 오라클 컨벤션  </a></li>
-    <li><a href=""> 😸 형상관리</a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%90%B1%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC"> 😸 형상관리</a></li>
    </ul> 
 <h1> ⌨️ 개발 </h1> 
    <ul>
-    <li><a href=""> 📅 회의록 및 개발일지 </a></li>
-    <li><a href=""> :dizzy_face: 이슈관리 </a></li>
-    <li><a href=""> ⛑ 데이터베이스 유지보수</a></li>
-   </ul> 
-<h1> 📱 시연 </h1> 
-   <ul>
-    <li><a href=""> 📠 프로토 타입</a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%93%85-%ED%9A%8C%EC%9D%98%EB%A1%9D-%EB%B0%8F-%EA%B0%9C%EB%B0%9C%EC%9D%BC%EC%A7%80"> 📅 회의록 및 개발일지 </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%98%B5-%EC%9D%B4%EC%8A%88%EA%B4%80%EB%A6%AC"> :dizzy_face: 이슈관리 </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%E2%9B%91-%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%B2%A0%EC%9D%B4%EC%8A%A4-%EC%9C%A0%EC%A7%80%EB%B3%B4%EC%88%98"> ⛑ 데이터베이스 유지보수</a></li>
    </ul> 
