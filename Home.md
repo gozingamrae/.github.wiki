@@ -2,7 +2,7 @@
 <h1>:wrench: 설계 </h1> 
    <ul>
     <li><a href="https://github.com/gozingamrae/.github/wiki/%E2%9D%93-%EC%8B%9C%EC%9E%A5-%EC%A1%B0%EC%82%AC-%EB%B0%8F-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%A8-%EB%B6%84%EC%84%9D">❓ 시장 조사 및 프로그램 분석 </a></li>
-    <li><a href="">💻 주요기능 </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%92%BB-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5">💻 주요기능 </a></li>
     <li><a <a href="">📃 사용자 시나리오 </a></li>
     <li><a href=""> 💡 업무 분석 </a></li>
     <li><a href=""> 📙 정책 정의서  </a></li>
