@@ -16,7 +16,7 @@
 <h1>:open_hands: 그룹 룰 </h1> 
    <ul>
     <li><a href=""> :star: JAVA 코딩 컨벤션 </a></li>
-    <li><a href=""> ⭕️ 오라클 컨벤션  </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%E2%AD%95%EF%B8%8F%EC%98%A4%EB%9D%BC%ED%81%B4-%EC%BB%A8%EB%B2%A4%EC%85%98"> ⭕️ 오라클 컨벤션  </a></li>
     <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%90%B1%ED%98%95%EC%83%81%EA%B4%80%EB%A6%AC"> 😸 형상관리</a></li>
    </ul> 
 <h1> ⌨️ 개발 </h1> 
