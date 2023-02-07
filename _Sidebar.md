@@ -6,7 +6,6 @@
     <li><a <a href="">📃 사용자 시나리오 </a></li>
     <li><a href=""> 💡 업무 분석 </a></li>
     <li><a href=""> 📙 정책 정의서  </a></li>
-    <li><a href=""> 📗 용어 정리  </a></li>
    </ul> 
 <h1>:file_folder: 데이터베이스 설계 </h1> 
    <ul>
