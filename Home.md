@@ -5,7 +5,7 @@
     <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%92%BB-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5">💻 주요기능 </a></li>
     <li><a <a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%93%83-%EC%82%AC%EC%9A%A9%EC%9E%90-%EC%8B%9C%EB%82%98%EB%A6%AC%EC%98%A4">📃 사용자 시나리오 </a></li>
     <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%92%A1-%EC%97%85%EB%AC%B4-%EB%B6%84%EC%84%9D"> 💡 업무 분석 </a></li>
-    <li><a href=""> 📙 정책 정의서  </a></li>
+    <li><a href="https://github.com/gozingamrae/.github/wiki/%F0%9F%93%99-%EC%A0%95%EC%B1%85-%EC%A0%95%EC%9D%98%EC%84%9C"> 📙 정책 정의서  </a></li>
     <li><a href=""> 📗 용어 정리  </a></li>
    </ul> 
 <h1>:file_folder: 데이터베이스 설계 </h1> 
